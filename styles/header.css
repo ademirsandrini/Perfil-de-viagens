@@ -1,13 +1,12 @@
 header {
   padding-block: 32px;
-
   font: var(--text-md);
 }
 
 header .container {
+  align-items: center;
   display: flex;
   justify-content: space-between;
-  align-items: center;
 }
 
 #profile {
@@ -15,35 +14,82 @@ header .container {
   gap: 32px;
 }
 
-#profile > div {
-  max-width: 384px;
-}
-
 #profile img {
-  width: 176px;
   height: 176px;
+  width: 176px;
   object-fit: cover;
   border-radius: 50%;
 }
 
+#profile > div {
+  max-width: 384px;
+}
+
 #profile h1 {
-  font: var(--text-lg);
-  color: var(--text-color-primary);
   margin-bottom: 8px;
+  color: var(--text-color-primary);
+  font: var(--text-lg);
 }
 
 #info {
-  list-style: none;
-
   display: flex;
   flex-direction: column;
   gap: 16px;
-
   width: 280px;
+  list-style: none;
 }
 
 #info li {
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 8px;
+}
+
+@media (max-width: 768px) {
+  header {
+    padding-block: 24px;
+  }
+
+  header .container {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  #profile {
+    gap: 24px;
+    max-width: 100%;
+  }
+
+  #info {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  #profile {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  #profile img {
+    height: 96px;
+    width: 96px;
+  }
+
+  #profile > div {
+    max-width: none;
+  }
+
+  #profile h1 {
+    font-size: 24px;
+  }
+
+  #info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }

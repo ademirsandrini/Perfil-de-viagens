@@ -1,24 +1,36 @@
 nav {
+  align-items: center;
   display: flex;
   justify-content: space-between;
-  align-items: center;
-
-  line-height: 0;
   padding-block: 20px;
+  line-height: 0;
 }
 
 nav ul {
-  list-style: none;
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 24px;
-
   padding-block: 8px;
+  list-style: none;
 }
 
 nav ul li:last-child img {
-  width: 40px;
   height: 40px;
+  width: 40px;
   object-fit: cover;
   border-radius: 50%;
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-wrap: wrap;
+    row-gap: 16px;
+  }
+
+  #primary-menu {
+    gap: 12px;
+    justify-content: space-between;
+    width: 100%;
+    line-height: normal;
+  }
 }
