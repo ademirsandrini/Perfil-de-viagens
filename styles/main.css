@@ -26,6 +26,11 @@ main img {
 }
 
 @media (max-width: 480px) {
+  main {
+    gap: 16px;
+    padding-block: 16px;
+  }
+
   main img {
     width: 100%;
   }

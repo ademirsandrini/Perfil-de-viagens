@@ -23,14 +23,19 @@ nav ul li:last-child img {
 
 @media (max-width: 480px) {
   nav {
-    flex-wrap: wrap;
-    row-gap: 16px;
+    padding-block: 16px;
+  }
+
+  nav ul {
+    padding-block: 0;
+  }
+
+  #primary-menu li:nth-child(2),
+  #primary-menu li:nth-child(3) {
+    display: none;
   }
 
   #primary-menu {
-    gap: 12px;
-    justify-content: space-between;
-    width: 100%;
-    line-height: normal;
+    gap: 20px;
   }
 }

@@ -11,11 +11,15 @@ footer span:nth-child(1) {
 
 @media (max-width: 480px) {
   footer {
-    flex-direction: column;
-    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 24px;
+    row-gap: 12px;
   }
 
   footer span:nth-child(1) {
+    flex-basis: 100%;
     margin-right: 0;
+    text-align: center;
   }
 }
